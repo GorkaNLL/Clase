@@ -1,0 +1,49 @@
+:root {
+  --navbar-h: 56px; /* altura aproximada de la navbar de Bootstrap */
+}
+
+/* Navbar siempre por encima de las slides */
+header {
+  z-index: 1030;
+}
+
+/* Efecto apilado: cada slide se pega bajo la navbar */
+.slide {
+  top: var(--navbar-h);
+  height: calc(100vh - var(--navbar-h));
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+.slide h2 {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Fondos (rutas relativas a este archivo) */
+.slide-mario   { background-image: url('../images/MarioW.png'); }
+.slide-pokemon { background-image: url('../images/pokemon.png'); }
+.slide-zelda   { background-image: url('../images/zelda.png'); }
+.slide-kirby   { background-image: url('../images/kirby4.jpg'); }
+
+/* Fondos de las slides de empresas */
+.slide-nintendo { background-image: url('../images/Logo_Nintendo_Empresa.png'); }
+.slide-gamefreak { background-image: url('../images/Logo_GameFreak.png'); }
+.slide-hal { background-image: url('../images/Logo_HAL_LAB.png'); }
+.slide-nlg { background-image: url('../images/Logo_Next_Level.png'); }
+
+/* La seccion con las cards tapa la ultima slide */
+.entidades {
+  z-index: 2;
+}
+
+.entidad-img {
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Imagenes de las cards con la misma altura */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
